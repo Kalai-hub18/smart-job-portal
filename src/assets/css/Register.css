@@ -1,0 +1,99 @@
+/* keep parity with Login styles */
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #f7f9fb 0%, #ffffff 100%);
+  padding: 2rem;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 520px;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(35, 45, 60, 0.08);
+  color: #1f2937;
+}
+
+.login-header h2 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.5rem;
+  color: #111827;
+}
+
+.login-header p {
+  margin: 0 0 1rem 0;
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+input[type="text"], input[type="email"], input[type="password"], select {
+  padding: 0.75rem;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid #e6e9ef;
+  color: #111827;
+  outline: none;
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+input::placeholder {
+  color: #9aa4b2;
+}
+
+input:focus {
+  border-color: #6471ff;
+  box-shadow: 0 0 0 4px rgba(100, 108, 255, 0.08);
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.5rem;
+}
+
+button[type="submit"] {
+  background: linear-gradient(90deg, #646cff, #535bf2);
+  color: #fff;
+  border: none;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.error { color: #e11d48; margin-bottom: 1rem; background: #fff5f7; padding: 0.5rem 0.75rem; border-radius: 6px; }
+
+.success { color: #059669; margin-bottom: 1rem; background: #ecfdf5; padding: 0.5rem 0.75rem; border-radius: 6px; }
+
+.signup-link { display: flex; gap: 0.5rem; align-items: center; margin-top: 0.75rem; }
+
+.signup-link .link { background: transparent; border: none; color: #646cff; cursor: pointer; padding: 0; font-weight: 600; }
+
+.signup-link .link:hover { text-decoration: underline; }
+
+@media (max-width: 520px) { .auth-card { padding: 1.25rem; margin: 1rem; } }
+
+/* logo */
+.auth-logo {
+  display: block;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 0.75rem auto;
+}
